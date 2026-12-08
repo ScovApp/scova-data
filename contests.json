@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T08:59:38+01:00",
+  "updatedAt": "2026-12-08T07:04:12+01:00",
   "pages": [
     {
       "id": "home",
@@ -27,6 +27,54 @@
           },
           "contests": [
             {
+              "id": "ogni-sorso-e-un-viaggio-2026",
+              "title": "Ogni sorso è un viaggio",
+              "prize": "immediati in palio. Inoltre fra tutti i partecipanti verrà effettuata l’estrazione finale di un viaggio da sogno da 5.000€. L'acquisto di prodotti SkipWater raddoppia le possibilità di vincere. Condividi Scadenza: 30-08-2026 Pubblicazione: 09-06-2026 Url:",
+              "platform": "Zuegg",
+              "category": "Viaggi",
+              "deadline": "2026-12-21",
+              "url": "https://myarea.zuegg.it/concorsi2026",
+              "termsUrl": "https://myarea.zuegg.it/upl/loyalty/Regolamento_Raccogli_i_tuoi_frutti2026.pdf",
+              "approved": true,
+              "mechanic": "instant_win",
+              "badges": [
+                "Vinci subito",
+                "Con scontrino"
+              ],
+              "imageUrl": "https://zuegg.youser.tech/upl/entities/page/skipper-visual.png",
+              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=myarea.zuegg.it&sz=256",
+              "cover": "https://zuegg.youser.tech/upl/entities/page/skipper-visual.png",
+              "coverUrl": "https://zuegg.youser.tech/upl/entities/page/skipper-visual.png",
+              "brandImage": "https://zuegg.youser.tech/upl/entities/page/skipper-visual.png",
+              "ogImage": "https://zuegg.youser.tech/upl/entities/page/skipper-visual.png",
+              "twitterImage": "https://zuegg.youser.tech/upl/entities/page/skipper-visual.png",
+              "image": "https://zuegg.youser.tech/upl/entities/page/skipper-visual.png"
+            },
+            {
+              "id": "concorso-kinder-vinci-momenti-insieme-2026-2027-prova-a-vincere-1-000-premi",
+              "title": "Concorso Kinder “Vinci Momenti Insieme 2026-2027”: prova a vincere 1.000 premi!",
+              "prize": "Momenti Insieme 2026-2027”: prova a vincere 1.000 premi!",
+              "platform": "Kinder",
+              "category": "Shopping",
+              "deadline": "2027-07-30",
+              "url": "https://www.kinder.com/it/it/xp/vincimomentiinsieme2026/",
+              "termsUrl": "https://www.ferrero.com/it/it/promozioni/vincimomentiinsieme2026",
+              "approved": true,
+              "mechanic": "instant_win",
+              "badges": [
+                "Vinci subito",
+                "Con scontrino"
+              ],
+              "imageUrl": "https://www.kinder.com/it/it/xp/vincimomentiinsieme2026/media/hp-bg-prizes-dsk-HEFY4R4T.png",
+              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=kinder.com&sz=256",
+              "cover": "https://www.kinder.com/it/it/xp/vincimomentiinsieme2026/media/hp-bg-prizes-dsk-HEFY4R4T.png",
+              "coverUrl": "https://www.kinder.com/it/it/xp/vincimomentiinsieme2026/media/hp-bg-prizes-dsk-HEFY4R4T.png",
+              "brandImage": "https://www.kinder.com/it/it/xp/vincimomentiinsieme2026/media/hp-bg-prizes-dsk-HEFY4R4T.png",
+              "ogImage": "https://www.kinder.com/it/it/xp/vincimomentiinsieme2026/media/hp-bg-prizes-dsk-HEFY4R4T.png",
+              "twitterImage": "https://www.kinder.com/it/it/xp/vincimomentiinsieme2026/media/hp-bg-prizes-dsk-HEFY4R4T.png",
+              "image": "https://www.kinder.com/it/it/xp/vincimomentiinsieme2026/media/hp-bg-prizes-dsk-HEFY4R4T.png"
+            },
+            {
               "id": "carnidyn-l-energia-che-ti-premia-2026",
               "title": "Carnidyn, l'energia che ti premia!",
               "prize": "Gift Card da 5€ - 10€ e premio finale iphone 17 pro + airpods pro 3",
@@ -49,54 +97,6 @@
               "ogImage": "https://www.carnidynlenergiachetipremia.it/assets/img/index.jpg",
               "twitterImage": "https://www.carnidynlenergiachetipremia.it/assets/img/index.jpg",
               "image": "https://www.carnidynlenergiachetipremia.it/assets/img/index.jpg"
-            },
-            {
-              "id": "con-ferrari-e-tutto-un-altro-gusto-2026",
-              "title": "Con Ferrari…è tutto un altro gusto!",
-              "prize": "Una planetaria Kenwood",
-              "platform": "Concorsoferrariformaggi",
-              "category": "Shopping",
-              "deadline": "2027-01-31",
-              "url": "https://www.concorsoferrariformaggi.it/",
-              "termsUrl": "https://www.concorsoferrariformaggi.it/assets/pdf/regolamento.pdf",
-              "approved": true,
-              "mechanic": "instant_win",
-              "badges": [
-                "Vinci subito",
-                "Con scontrino"
-              ],
-              "imageUrl": "https://www.concorsoferrariformaggi.it/assets/img/index.jpg",
-              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=concorsoferrariformaggi.it&sz=256",
-              "cover": "https://www.concorsoferrariformaggi.it/assets/img/index.jpg",
-              "coverUrl": "https://www.concorsoferrariformaggi.it/assets/img/index.jpg",
-              "brandImage": "https://www.concorsoferrariformaggi.it/assets/img/index.jpg",
-              "ogImage": "https://www.concorsoferrariformaggi.it/assets/img/index.jpg",
-              "twitterImage": "https://www.concorsoferrariformaggi.it/assets/img/index.jpg",
-              "image": "https://www.concorsoferrariformaggi.it/assets/img/index.jpg"
-            },
-            {
-              "id": "concorso-neutrogena-carefree-ob-listerine-piz-buin-johnson-s-baby-130-gift-card-guzzini-2026",
-              "title": "Concorso Neutrogena, Carefree, OB, Listerine, Piz Buin, Johnson’s baby… 130 gift card Guzzini",
-              "prize": "l premio è un buono digitale spendibile sul sito www.guzzini.com",
-              "platform": "Kenvuebrands",
-              "category": "Shopping",
-              "deadline": "2026-12-29",
-              "url": "https://www.kenvuebrands.com/it/scegli-il-meglio-per-chi-ami",
-              "termsUrl": "https://assets.ctfassets.net/za5qny03n4xo/1IJGmbWFl7uACXhMiytbmv/e971b82d978c5fbeaa60c0221914d500/2025_0580_Regolamento_1_1_PDFA_1.pdf",
-              "approved": true,
-              "mechanic": "instant_win",
-              "badges": [
-                "Vinci subito",
-                "Con scontrino"
-              ],
-              "imageUrl": "https://images.ctfassets.net/za5qny03n4xo/20xLgGt05cuNt1YZXTYSn/32fc5309cfe9fdd5bd7c153c0bb61b8e/banner__1__JPG.Jpg?fm=webp&w=1920",
-              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=kenvuebrands.com&sz=256",
-              "cover": "https://images.ctfassets.net/za5qny03n4xo/20xLgGt05cuNt1YZXTYSn/32fc5309cfe9fdd5bd7c153c0bb61b8e/banner__1__JPG.Jpg?fm=webp&w=1920",
-              "coverUrl": "https://images.ctfassets.net/za5qny03n4xo/20xLgGt05cuNt1YZXTYSn/32fc5309cfe9fdd5bd7c153c0bb61b8e/banner__1__JPG.Jpg?fm=webp&w=1920",
-              "brandImage": "https://images.ctfassets.net/za5qny03n4xo/20xLgGt05cuNt1YZXTYSn/32fc5309cfe9fdd5bd7c153c0bb61b8e/banner__1__JPG.Jpg?fm=webp&w=1920",
-              "ogImage": "https://images.ctfassets.net/za5qny03n4xo/20xLgGt05cuNt1YZXTYSn/32fc5309cfe9fdd5bd7c153c0bb61b8e/banner__1__JPG.Jpg?fm=webp&w=1920",
-              "twitterImage": "https://images.ctfassets.net/za5qny03n4xo/20xLgGt05cuNt1YZXTYSn/32fc5309cfe9fdd5bd7c153c0bb61b8e/banner__1__JPG.Jpg?fm=webp&w=1920",
-              "image": "https://images.ctfassets.net/za5qny03n4xo/20xLgGt05cuNt1YZXTYSn/32fc5309cfe9fdd5bd7c153c0bb61b8e/banner__1__JPG.Jpg?fm=webp&w=1920"
             }
           ]
         },
@@ -111,80 +111,7 @@
             "showDeadline": true,
             "showCategory": true
           },
-          "contests": [
-            {
-              "id": "zurich-game-2026",
-              "title": "Zurich Game 2026",
-              "prize": "Portacarte Secrid x Freitag, stampanti foto Polaroid e cuffie wireless Marshall",
-              "platform": "Zurich",
-              "category": "Tech",
-              "deadline": "2026-12-31",
-              "url": "https://www.zurich.it/zurich-game",
-              "imageUrl": "https://www.google.com/s2/favicons?domain=zurich.it&sz=256",
-              "cover": "https://www.google.com/s2/favicons?domain=zurich.it&sz=256",
-              "coverUrl": "https://www.google.com/s2/favicons?domain=zurich.it&sz=256",
-              "brandImage": "https://www.google.com/s2/favicons?domain=zurich.it&sz=256",
-              "ogImage": "",
-              "twitterImage": "",
-              "image": "https://www.google.com/s2/favicons?domain=zurich.it&sz=256",
-              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=zurich.it&sz=256",
-              "termsUrl": "https://www.zurich.it/zurich-per-te/concorsi-e-operazioni-a-premio",
-              "approved": true,
-              "mechanic": "quiz",
-              "badges": [
-                "Quiz",
-                "Estrazione"
-              ]
-            },
-            {
-              "id": "simmenthal-sempre-originale-vinci-153-kit-da-mare-sacca-borraccia-telo-o-viaggio-da-10-000-2027",
-              "title": "Simmenthal – Sempre Originale: vinci 153 kit da mare (sacca, borraccia, telo) o viaggio da 10.000€",
-              "prize": "153 kit da mare (sacca, borraccia, telo) o viaggio da 10.000€",
-              "platform": "Simmenthal",
-              "category": "Viaggi",
-              "deadline": "2027-01-31",
-              "url": "https://sempreoriginale.simmenthal.it/",
-              "termsUrl": "https://sempreoriginale.simmenthal.it/regolamento.pdf",
-              "approved": true,
-              "mechanic": "instant_win",
-              "badges": [
-                "Vinci subito",
-                "Con scontrino"
-              ],
-              "imageUrl": "https://sempreoriginale.simmenthal.it/Banner_Testata.jpg",
-              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=sempreoriginale.simmenthal.it&sz=256",
-              "cover": "https://sempreoriginale.simmenthal.it/Banner_Testata.jpg",
-              "coverUrl": "https://sempreoriginale.simmenthal.it/Banner_Testata.jpg",
-              "brandImage": "https://sempreoriginale.simmenthal.it/Banner_Testata.jpg",
-              "ogImage": "https://sempreoriginale.simmenthal.it/Banner_Testata.jpg",
-              "twitterImage": "https://sempreoriginale.simmenthal.it/Banner_Testata.jpg",
-              "image": "https://sempreoriginale.simmenthal.it/Banner_Testata.jpg"
-            },
-            {
-              "id": "concorso-purity-program-by-levissima-2027",
-              "title": "Concorso “PURITY PROGRAM BY LEVISSIMA",
-              "prize": "STATUS in palio. Condividi Scadenza: 31-12-2026 Pubblicazione: 02-08-2026 Url:",
-              "platform": "Rigeneriamoinsieme",
-              "category": "Shopping",
-              "deadline": "2027-04-29",
-              "url": "https://www.rigeneriamoinsieme.it/purity-program",
-              "termsUrl": "https://www.rigeneriamoinsieme.it/modules/custom/loyalty/MK%2012_26%20RIGENERIAMO%20INSIEME%20BY%20LEVISSIMA.pdf",
-              "approved": true,
-              "mechanic": "instant_win",
-              "badges": [
-                "Vinci subito",
-                "Con scontrino"
-              ],
-              "imageUrl": "https://www.rigeneriamoinsieme.it/themes/custom/rigeneriamo_insieme/assets/images/bg.jpg",
-              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=rigeneriamoinsieme.it&sz=256",
-              "cover": "https://www.rigeneriamoinsieme.it/themes/custom/rigeneriamo_insieme/assets/images/bg.jpg",
-              "coverUrl": "https://www.rigeneriamoinsieme.it/themes/custom/rigeneriamo_insieme/assets/images/bg.jpg",
-              "brandImage": "https://www.rigeneriamoinsieme.it/themes/custom/rigeneriamo_insieme/assets/images/bg.jpg",
-              "ogImage": "https://www.rigeneriamoinsieme.it/themes/custom/rigeneriamo_insieme/assets/images/bg.jpg",
-              "twitterImage": "https://www.rigeneriamoinsieme.it/themes/custom/rigeneriamo_insieme/assets/images/bg.jpg",
-              "image": "https://www.rigeneriamoinsieme.it/themes/custom/rigeneriamo_insieme/assets/images/bg.jpg"
-            }
-          ]
+          "contests": []
         },
         {
           "id": "expiring_soon",
@@ -199,75 +126,75 @@
           },
           "contests": [
             {
-              "id": "piccoli-esploratori-crescono-con-crema-bel-paese-vinci-1-500-kit-di-jurassic-world-2026",
-              "title": "Piccoli esploratori crescono con Crema Bel Paese: vinci 1.500 kit di Jurassic World",
-              "prize": "1.500 kit di Jurassic World",
-              "platform": "Galbani",
-              "category": "Shopping",
-              "deadline": "2026-12-03",
-              "url": "https://www.galbani.it/piccoli-esploratori-crescono-con-crema-bel-paese/home",
-              "termsUrl": "https://storage.googleapis.com/bucket-standard-assets/creamabelpaeseesploratori/docs/regolamento.pdf",
+              "id": "president-vivi-il-piacere-gourmet-vinci-150-set-zwilling-con-coltello-e-tagliere-o-viaggio-a-londra-2026",
+              "title": "President “Vivi il Piacere Gourmet”: vinci 150 set Zwilling con coltello e tagliere o viaggio a Londra",
+              "prize": "150 set Zwilling con coltello e tagliere o viaggio a Londra",
+              "platform": "Presidentformaggi",
+              "category": "Viaggi",
+              "deadline": "2026-12-10",
+              "url": "https://www.presidentformaggi.it/vivi-il-piacere-gourmet/home",
+              "termsUrl": "https://storage.googleapis.com/bucket-standard-assets/galbanipresidentlocatelli2026/docs/regolamento.pdf",
               "approved": true,
               "mechanic": "instant_win",
               "badges": [
                 "Vinci subito",
                 "Con scontrino"
               ],
-              "imageUrl": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256",
-              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256",
-              "cover": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256",
-              "coverUrl": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256",
-              "brandImage": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256",
-              "ogImage": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256",
-              "twitterImage": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256",
-              "image": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256"
+              "imageUrl": "https://www.google.com/s2/favicons?domain=presidentformaggi.it&sz=256",
+              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=presidentformaggi.it&sz=256",
+              "cover": "https://www.google.com/s2/favicons?domain=presidentformaggi.it&sz=256",
+              "coverUrl": "https://www.google.com/s2/favicons?domain=presidentformaggi.it&sz=256",
+              "brandImage": "https://www.google.com/s2/favicons?domain=presidentformaggi.it&sz=256",
+              "ogImage": "https://www.google.com/s2/favicons?domain=presidentformaggi.it&sz=256",
+              "twitterImage": "https://www.google.com/s2/favicons?domain=presidentformaggi.it&sz=256",
+              "image": "https://www.google.com/s2/favicons?domain=presidentformaggi.it&sz=256"
             },
             {
-              "id": "donnad-connessi-con-il-pulito-2026",
-              "title": "Connessi con il pulito",
-              "prize": "Apple Watch, iPhone 17 Pro e AirPods 4",
-              "platform": "DonnaD / Henkel",
-              "category": "Casa & Famiglia",
-              "deadline": "2026-12-06",
-              "url": "https://concorsi.donnad.it/concorso/connessi-con-il-pulito",
-              "imageUrl": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "cover": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "coverUrl": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "brandImage": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "ogImage": "",
-              "twitterImage": "",
-              "image": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=henkel.it&sz=256",
-              "termsUrl": "https://concorsi.donnad.it/brand/donnad/connessi-con-il-pulito/regolamento.pdf",
+              "id": "dacia-sandrider-experience-tour-2026",
+              "title": "Dacia Sandrider Experience Tour",
+              "prize": "il partecipante che avrà registrato il miglior tempo assoluto a livello nazionale. Condividi Scadenza: 12-12-2026 Pubblicazione: 30-06-2026 Url:",
+              "platform": "Dacia",
+              "category": "Shopping",
+              "deadline": "2026-12-12",
+              "url": "https://sandriderexperiencetour.dacia.it/",
+              "termsUrl": "https://sandriderexperiencetour.dacia.it/assets/docs/Regolamento_def.pdf",
               "approved": true,
               "mechanic": "instant_win",
               "badges": [
                 "Vinci subito",
                 "Con scontrino"
-              ]
+              ],
+              "imageUrl": "https://sandriderexperiencetour.dacia.it/assets/img/hero-bg.jpg",
+              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=sandriderexperiencetour.dacia.it&sz=256",
+              "cover": "https://sandriderexperiencetour.dacia.it/assets/img/hero-bg.jpg",
+              "coverUrl": "https://sandriderexperiencetour.dacia.it/assets/img/hero-bg.jpg",
+              "brandImage": "https://sandriderexperiencetour.dacia.it/assets/img/hero-bg.jpg",
+              "ogImage": "https://sandriderexperiencetour.dacia.it/assets/img/hero-bg.jpg",
+              "twitterImage": "https://sandriderexperiencetour.dacia.it/assets/img/hero-bg.jpg",
+              "image": "https://sandriderexperiencetour.dacia.it/assets/img/hero-bg.jpg"
             },
             {
-              "id": "donnad-proteggi-ripara-capelli-wave2-2026",
-              "title": "Proteggi e ripara i tuoi capelli Wave 2",
-              "prize": "Premi beauty e benessere come da regolamento",
-              "platform": "DonnaD / Henkel Beauty",
-              "category": "Benessere",
-              "deadline": "2026-12-07",
-              "url": "https://concorsi.donnad.it/concorso/proteggi-e-ripara-i-tuoi-capelli-wave-2",
-              "imageUrl": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "cover": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "coverUrl": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "brandImage": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "ogImage": "",
-              "twitterImage": "",
-              "image": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=henkel.it&sz=256",
-              "termsUrl": "https://concorsi.donnad.it/brand/donnad/proteggi-e-ripara-i-tuoi-capelli-wave-2/regolamento.pdf",
+              "id": "bbva-compra-e-vinci-2026",
+              "title": "Compra & Vinci BBVA 2026",
+              "prize": "Buoni Regalo Amazon.it da 50€ e premi trimestrali",
+              "platform": "BBVA",
+              "category": "Shopping",
+              "deadline": "2026-12-15",
+              "url": "https://www.bbva.it/persone/promozioni/compra-vinci.html",
+              "imageUrl": "https://www.bbva.it/content/dam/public-web/italia/images/persone/promozioni/compra-vinci/campana-julio-2026/img-1-web.im1782892005229im.png?imwidth=960",
+              "cover": "https://www.bbva.it/content/dam/public-web/italia/images/persone/promozioni/compra-vinci/campana-julio-2026/img-1-web.im1782892005229im.png?imwidth=960",
+              "coverUrl": "https://www.bbva.it/content/dam/public-web/italia/images/persone/promozioni/compra-vinci/campana-julio-2026/img-1-web.im1782892005229im.png?imwidth=960",
+              "brandImage": "https://www.bbva.it/content/dam/public-web/italia/images/persone/promozioni/compra-vinci/campana-julio-2026/img-1-web.im1782892005229im.png?imwidth=960",
+              "ogImage": "https://www.bbva.it/content/dam/public-web/italia/images/persone/promozioni/compra-vinci/campana-julio-2026/img-1-web.im1782892005229im.png?imwidth=960",
+              "twitterImage": "https://www.bbva.it/content/dam/public-web/italia/images/persone/promozioni/compra-vinci/campana-julio-2026/img-1-web.im1782892005229im.png?imwidth=960",
+              "image": "https://www.bbva.it/content/dam/public-web/italia/images/persone/promozioni/compra-vinci/campana-julio-2026/img-1-web.im1782892005229im.png?imwidth=960",
+              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=bbva.it&sz=256",
+              "termsUrl": "https://www.bbva.it/content/dam/public-web/italia/documents/general/documenti-legali/promozioni/compra-e-vinci.pdf",
               "approved": true,
-              "mechanic": "instant_win",
+              "mechanic": "periodic_draw",
               "badges": [
-                "Vinci subito",
-                "Con scontrino"
+                "Estrazione",
+                "Missioni"
               ]
             }
           ]
@@ -284,78 +211,6 @@
             "showCategory": true
           },
           "contests": [
-            {
-              "id": "piccoli-esploratori-crescono-con-crema-bel-paese-vinci-1-500-kit-di-jurassic-world-2026",
-              "title": "Piccoli esploratori crescono con Crema Bel Paese: vinci 1.500 kit di Jurassic World",
-              "prize": "1.500 kit di Jurassic World",
-              "platform": "Galbani",
-              "category": "Shopping",
-              "deadline": "2026-12-03",
-              "url": "https://www.galbani.it/piccoli-esploratori-crescono-con-crema-bel-paese/home",
-              "termsUrl": "https://storage.googleapis.com/bucket-standard-assets/creamabelpaeseesploratori/docs/regolamento.pdf",
-              "approved": true,
-              "mechanic": "instant_win",
-              "badges": [
-                "Vinci subito",
-                "Con scontrino"
-              ],
-              "imageUrl": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256",
-              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256",
-              "cover": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256",
-              "coverUrl": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256",
-              "brandImage": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256",
-              "ogImage": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256",
-              "twitterImage": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256",
-              "image": "https://www.google.com/s2/favicons?domain=galbani.it&sz=256"
-            },
-            {
-              "id": "donnad-connessi-con-il-pulito-2026",
-              "title": "Connessi con il pulito",
-              "prize": "Apple Watch, iPhone 17 Pro e AirPods 4",
-              "platform": "DonnaD / Henkel",
-              "category": "Casa & Famiglia",
-              "deadline": "2026-12-06",
-              "url": "https://concorsi.donnad.it/concorso/connessi-con-il-pulito",
-              "imageUrl": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "cover": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "coverUrl": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "brandImage": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "ogImage": "",
-              "twitterImage": "",
-              "image": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=henkel.it&sz=256",
-              "termsUrl": "https://concorsi.donnad.it/brand/donnad/connessi-con-il-pulito/regolamento.pdf",
-              "approved": true,
-              "mechanic": "instant_win",
-              "badges": [
-                "Vinci subito",
-                "Con scontrino"
-              ]
-            },
-            {
-              "id": "donnad-proteggi-ripara-capelli-wave2-2026",
-              "title": "Proteggi e ripara i tuoi capelli Wave 2",
-              "prize": "Premi beauty e benessere come da regolamento",
-              "platform": "DonnaD / Henkel Beauty",
-              "category": "Benessere",
-              "deadline": "2026-12-07",
-              "url": "https://concorsi.donnad.it/concorso/proteggi-e-ripara-i-tuoi-capelli-wave-2",
-              "imageUrl": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "cover": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "coverUrl": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "brandImage": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "ogImage": "",
-              "twitterImage": "",
-              "image": "https://www.google.com/s2/favicons?domain=donnad.it&sz=256",
-              "providerLogoUrl": "https://www.google.com/s2/favicons?domain=henkel.it&sz=256",
-              "termsUrl": "https://concorsi.donnad.it/brand/donnad/proteggi-e-ripara-i-tuoi-capelli-wave-2/regolamento.pdf",
-              "approved": true,
-              "mechanic": "instant_win",
-              "badges": [
-                "Vinci subito",
-                "Con scontrino"
-              ]
-            },
             {
               "id": "president-vivi-il-piacere-gourmet-vinci-150-set-zwilling-con-coltello-e-tagliere-o-viaggio-a-londra-2026",
               "title": "President “Vivi il Piacere Gourmet”: vinci 150 set Zwilling con coltello e tagliere o viaggio a Londra",
